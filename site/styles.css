@@ -1,6 +1,7 @@
 /* Sprocket site styles. Colors, fonts, spacing and radii come from style-guide/tokens.css. */
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h, 108px) + 16px); }
 body {
   margin: 0;
