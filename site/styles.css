@@ -193,6 +193,18 @@ p { margin: 0; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--focus-ring); outline-offset: 1px; border-color: var(--indigo); }
 .form-note { font-size: 13px; line-height: 20px; color: var(--ink-muted); }
 .form .btn { justify-self: start; }
+.form .btn:disabled { opacity: .7; cursor: progress; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form { position: relative; }
+.form-status { font-size: 14px; line-height: 20px; min-height: 0; }
+.form-status:empty { display: none; }
+.form-status.is-error { color: var(--danger); font-weight: 600; }
+.field [aria-invalid="true"] { border-color: var(--danger); }
+.form-done { align-content: start; }
+.form-done h3 { font-size: 24px; line-height: 32px; }
+.form-done p { color: var(--ink-muted); }
+.done-check { position: relative; width: 44px; height: 44px; border-radius: 50%; background: var(--velocity); }
+.done-check::after { content: ""; position: absolute; left: 16px; top: 10px; width: 9px; height: 18px; border: solid var(--on-velocity); border-width: 0 3px 3px 0; transform: rotate(45deg); }
 
 /* Footer */
 .site-footer { background: var(--surface-inverse); color: #C3C8D6; padding: var(--space-16) 0 var(--space-8); }
