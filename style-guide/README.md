@@ -95,32 +95,41 @@ All three are free, open-licensed fonts on Google Fonts. Calibre, the font the w
 - Cards and panels use `radius-md`; images use `radius-lg` or `radius-xl`, echoing the soft corners of the symbol's blades.
 - Borders over shadows: a 1px `line` hairline separates cards. Use a shadow only for floating elements like menus.
 
-## Minimalism and the line motif
+## Minimalism
 
-Sprocket is minimal. Type, space and the logo do the work. Don't use decorative blocks, tiles, filled squares, illustrative shapes or "speed streaks"; they don't say anything about moving money. Web pages rely on type, space, the logo and photography. In presentations, the title slide carries the line motif; nothing else gets decoration.
+Sprocket is minimal. Type, space and the logo do the work. Don't use decorative blocks, tiles, filled squares, illustrative shapes, "speed streaks" or other graphics; they don't say anything about moving money. Web pages rely on type, space, the logo and photography. Presentations rely on type, space and the logo; no slide carries a decorative graphic.
 
-### The line motif
-
-A short indigo leg, a coral waypoint dot and a long coral leg, in one horizontal row with fully rounded ends: money setting out, passing through Sprocket, and arriving.
-
-- **Proportions**, in multiples of the line width (w): short leg 1.4w, gap 0.4w, dot 1w, gap 0.4w, long leg about 13.8w (roughly ten times the short leg). Keep the pieces close; the gaps never grow.
-- **Size**: w is 96px on a 1920×1080 slide (5% of the slide height).
-- **Colors** are fixed: indigo, coral, coral, on midnight or white. Never velocity, never a gradient.
-- **Where**: presentation title slides only. Once per slide, below the headline, never over text. Not on websites or other web pages, and not on section dividers, closing slides or content slides.
-- The long leg ends inside the frame. Don't stretch, angle, stack or animate the pieces apart; a short slide-in of the whole row is fine.
-- Use the markup from the LineMotif component in the Sprocket design system or the Sprocket Presentation Template; don't redraw it.
+The line motif (a short indigo leg, a coral dot and a long coral leg) is retired as of November 30, 2026. Don't use it on title slides or anywhere else.
 
 ### Dots
 
-- A dot is never wider than the line it accompanies.
-- A dot set apart from a line uses a standard brand color: `coral`, `indigo` or `ink` / `ink-on-inverse`.
-- Only a dot that sits on a line's end cap may be a lighter tint of that line's color.
-- On its own, a dot marks a waypoint: a single coral dot before a section label, or a row of markers with the current one in coral.
+Dots appear only as section markers on presentation dividers.
 
-### Section dividers and closing slides
+- A dot set apart from a line uses a standard brand color: `coral`, `indigo` or `ink` / `ink-on-inverse`. Markers that aren't current use `line` on light grounds or `#26384D` on midnight.
+- On its own, a dot marks a waypoint: a single coral dot before a section header, or a row of markers with the current one in coral.
 
-- Section dividers use one of three styles, one per deck: **single waypoint** (a coral dot before the section label), **waypoint markers** (one dot per section, the current one coral, with "Section 2 of 4" in words) or **type only** (a large IBM Plex Mono section number in slate).
-- Closing slides carry the logo, the tagline, contact details and one indigo call to action, with no motif. Never end on text alone without the logo.
+### Title slides
+
+- Midnight ground with the reversed logo top left, by default.
+- The deck title in sentence case ending with a period, an optional one-line subtitle, then the presenter's name and title and the date.
+- Nothing else: no eyebrow, no graphic.
+- Approved alternatives in the Sprocket Presentation Template: minimal (title and presenter only), anchored (title high, presenter low) and light (white ground, color logo).
+
+### Section dividers
+
+- One of three styles, one per deck: **single waypoint** (a coral dot before the section header), **waypoint markers** (one dot per section, the current one coral, with the section header beside the dots) or **type only** (a large IBM Plex Mono section number in slate, which serves as the header).
+- The section header comes before the section title and reads "Section 2", without "of 4".
+- Midnight ground by default. Approved alternatives: waypoint markers on frost (`surface-subtle`), type only on white, and a split type-only layout with the number on the left and the title on the right.
+
+### Closing slides
+
+- The large logo and the tagline "Move Money Fast.", and nothing else: no button, call to action, contact details or graphic. Give contact details out loud or in the follow-up note.
+- Midnight ground with the reversed logo by default; on white with the color logo when the deck opens with the light title slide.
+- Never end on text alone without the logo.
+
+### Every slide
+
+Every slide, including title and closing slides, carries the disclosure word for word in the footer.
 
 ## Imagery
 
