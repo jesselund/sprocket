@@ -92,9 +92,35 @@ All three are free, open-licensed fonts on Google Fonts. Calibre, the font the w
 - Spacing follows a 4px base: `space-1` to `space-24`. Sections are separated by `space-16` to `space-24` on desktop.
 - Content max width 1200px; text columns no wider than 680px.
 - Buttons, badges and status pills are always fully rounded (`radius-pill`), as in the 2022 guide.
-- Cards and panels use `radius-md`; images and large brand blocks use `radius-lg` or `radius-xl`, echoing the soft corners of the symbol's blades.
+- Cards and panels use `radius-md`; images use `radius-lg` or `radius-xl`, echoing the soft corners of the symbol's blades.
 - Borders over shadows: a 1px `line` hairline separates cards. Use a shadow only for floating elements like menus.
-- Motif: thin angled hairlines and horizontal "speed streaks" (short pills at varied widths) suggest motion. Use them sparingly behind heroes and section breaks, never over text.
+
+## Minimalism and the line motif
+
+Sprocket is minimal. Type, space and the logo do the work. Don't use decorative blocks, tiles, filled squares, illustrative shapes or "speed streaks"; they don't say anything about moving money. Web pages rely on type, space, the logo and photography. In presentations, the title slide carries the line motif; nothing else gets decoration.
+
+### The line motif
+
+A short indigo leg, a coral waypoint dot and a long coral leg, in one horizontal row with fully rounded ends: money setting out, passing through Sprocket, and arriving.
+
+- **Proportions**, in multiples of the line width (w): short leg 1.4w, gap 0.4w, dot 1w, gap 0.4w, long leg about 13.8w (roughly ten times the short leg). Keep the pieces close; the gaps never grow.
+- **Size**: w is 96px on a 1920×1080 slide (5% of the slide height).
+- **Colors** are fixed: indigo, coral, coral, on midnight or white. Never velocity, never a gradient.
+- **Where**: presentation title slides only. Once per slide, below the headline, never over text. Not on websites or other web pages, and not on section dividers, closing slides or content slides.
+- The long leg ends inside the frame. Don't stretch, angle, stack or animate the pieces apart; a short slide-in of the whole row is fine.
+- Use the markup from the LineMotif component in the Sprocket design system or the Sprocket Presentation Template; don't redraw it.
+
+### Dots
+
+- A dot is never wider than the line it accompanies.
+- A dot set apart from a line uses a standard brand color: `coral`, `indigo` or `ink` / `ink-on-inverse`.
+- Only a dot that sits on a line's end cap may be a lighter tint of that line's color.
+- On its own, a dot marks a waypoint: a single coral dot before a section label, or a row of markers with the current one in coral.
+
+### Section dividers and closing slides
+
+- Section dividers use one of three styles, one per deck: **single waypoint** (a coral dot before the section label), **waypoint markers** (one dot per section, the current one coral, with "Section 2 of 4" in words) or **type only** (a large IBM Plex Mono section number in slate).
+- Closing slides carry the logo, the tagline, contact details and one indigo call to action, with no motif. Never end on text alone without the logo.
 
 ## Imagery
 
@@ -106,8 +132,8 @@ Sprocket now serves businesses and institutions, so photography moves away from 
 
 ## Iconography
 
-Line icons with a 1.5px stroke, rounded caps and joins, drawn on a 24px grid, in `ink` or `indigo-text`. Tabler Icons or Lucide match this style. Icons never carry meaning alone; pair them with a label.
+Line icons with a 1.5px stroke, rounded caps and joins, drawn on a 24px grid, in `ink` or `indigo-text`. Icons stand on their own, never inside a filled tile or circle. Tabler Icons or Lucide match this style. Icons never carry meaning alone; pair them with a label.
 
 ## Using this system
 
-Colors are semantic tokens with a light and a dark theme; the light theme is the primary one. Use the token, not the hex value. Load the fonts from Google Fonts: Manrope 500/600/700, Public Sans 300/400/600, IBM Plex Mono 400. Logos are in the Logos asset group. Components (buttons, navigation, rate cards, forms) will be added as the website is built.
+Colors are semantic tokens with a light and a dark theme. The light theme is the primary one for documents; web pages default to the dark theme and follow the visitor's system setting where the browser reports one. A theme toggle in the header (a 44px outlined pill button with a moon line icon in the light theme and a sun in the dark theme) lets visitors override it: it sets `data-theme="light"` or `"dark"` on `<html>` and remembers the choice in the browser. In the dark theme, swap the header logo for the reversed version. Use the token, not the hex value. Load the fonts from Google Fonts: Manrope 500/600/700, Public Sans 300/400/600, IBM Plex Mono 400. Logos are in the Logos asset group. Components (buttons, navigation, rate cards, forms) will be added as the website is built.
