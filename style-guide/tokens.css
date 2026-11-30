@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Public+Sans:wght@300;400;600&family=IBM+Plex+Mono:wght@400&display=swap');
 
 :root {
+  color-scheme: light;
   --surface: #FFFFFF;
   --surface-subtle: #F5F6FA;
   --surface-inverse: #0B1B2B;
@@ -42,8 +43,10 @@
   --radius-pill: 999px;
 }
 
+/* Dark theme: follows the system setting unless the page sets data-theme="light" or "dark" on <html>. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --surface: #0B1B2B;
     --surface-subtle: #15283C;
     --surface-inverse: #15283C;
@@ -59,4 +62,22 @@
     --danger: #F97066;
     --focus-ring: #A5A8FF;
   }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #0B1B2B;
+  --surface-subtle: #15283C;
+  --surface-inverse: #15283C;
+  --midnight: #1C3048;
+  --ink: #F5F6FA;
+  --ink-muted: #A3ABBD;
+  --line: #26384D;
+  --indigo-text: #A5A8FF;
+  --coral-text: #FB6B57;
+  --velocity-text: #3DDBC4;
+  --success: #47CD89;
+  --warning: #FDB022;
+  --danger: #F97066;
+  --focus-ring: #A5A8FF;
 }
