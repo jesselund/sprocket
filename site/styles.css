@@ -2,10 +2,10 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h, 108px) + 16px); }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h, 73px) + 16px); }
 body {
   margin: 0;
-  padding-top: var(--header-h, 108px);
+  padding-top: var(--header-h, 73px);
   background: var(--surface);
   color: var(--ink);
   font-family: var(--font-sans);
@@ -255,4 +255,4 @@ p { margin: 0; }
   .pair .amount { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-@media (max-width: 760px) { .eyebrow { font-size: 17px; line-height: 24px; } .disclosure-bar p { font-size: 12px; line-height: 16px; text-align: left; } body { padding-top: var(--header-h, 136px); } }
+@media (max-width: 760px) { .eyebrow { font-size: 17px; line-height: 24px; } .disclosure-bar p { font-size: 12px; line-height: 16px; text-align: left; } body { padding-top: var(--header-h, 73px); } }
