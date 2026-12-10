@@ -146,6 +146,18 @@ p { margin: 0; }
 .features p { color: var(--ink-muted); }
 .num { color: var(--indigo-text); font-size: 14px; line-height: 28px; }
 
+/* Hero amount */
+.amount-block { padding-bottom: var(--space-6); margin-bottom: var(--space-4); border-bottom: 1px solid var(--line); }
+.amount-big { font-size: 34px; line-height: 42px; }
+
+/* Push and pull */
+.flow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+.flow-col { border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-8); display: grid; gap: var(--space-6); align-content: start; }
+.flow-col > .label { margin: 0; }
+.flow-item { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+.flow-item h3 { margin-bottom: var(--space-2); }
+.flow-item p { color: var(--ink-muted); }
+
 /* Fund on demand */
 .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
 .compare-col { border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-8); }
@@ -220,7 +232,7 @@ p { margin: 0; }
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid, .split { grid-template-columns: minmax(0, 1fr); gap: var(--space-12); }
-  .cards, .compare { grid-template-columns: minmax(0, 1fr); }
+  .cards, .compare, .flow { grid-template-columns: minmax(0, 1fr); }
   .section, .hero { padding: var(--space-16) 0; }
 }
 @media (max-width: 760px) {
@@ -236,7 +248,7 @@ p { margin: 0; }
   .site-nav a:not(.btn) { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); }
   .site-nav .btn { margin-top: var(--space-4); height: 48px; }
   .section, .hero { padding: var(--space-12) 0; }
-  .card, .form, .handles, .compare-col { padding: var(--space-6); }
+  .card, .form, .handles, .compare-col, .flow-col { padding: var(--space-6); }
   .pair .amount { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
