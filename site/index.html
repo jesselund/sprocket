@@ -79,15 +79,20 @@
         <span class="label">Payment</span>
         <span class="pill pill-live"><span class="dot"></span>Settled in 0.39 seconds</span>
       </div>
-      <div class="amount-block">
-        <span class="ccy">Amount</span>
-        <span class="amount amount-big">$250,000.00</span>
+      <div class="route" aria-hidden="true">
+        <span class="node">USD</span>
+        <span class="track"><span class="pulse"></span></span>
+        <span class="node node-to">EUR</span>
       </div>
-      <div class="card-row"><span>Type</span><span>Push to account</span></div>
-      <div class="card-row"><span>From</span><span>Operating account <span class="mono">••4821</span></span></div>
-      <div class="card-row"><span>To</span><span>Northwind Supply Co. <span class="mono">••0937</span></span></div>
-      <div class="card-row"><span>Reference</span><span>Invoice 4471</span></div>
-      <p class="card-note">Illustrative example.</p>
+      <div class="pair">
+        <div><span class="ccy">You send</span><span class="amount">$250,000.00</span></div>
+        <div class="pair-to"><span class="ccy">They receive</span><span class="amount">€229,600.00</span></div>
+      </div>
+      <div class="card-row"><span>Rate</span><span class="mono">0.9184</span></div>
+      <div class="card-row"><span>Foreign transaction fee</span><span class="mono">$0.00</span></div>
+      <div class="card-row"><span>Delivery</span><span>Push to account</span></div>
+      <div class="card-row"><span>To</span><span>Halden Maschinenbau GmbH <span class="mono">••4471</span></span></div>
+      <p class="card-note">Illustrative example. Not a live rate.</p>
     </div>
   </div>
 </section>
@@ -131,7 +136,7 @@
     <div>
       <p class="eyebrow">Named virtual accounts</p>
       <h2>U.S. bank accounts for your customers, on demand.</h2>
-      <p class="body-l">Open a named account for each of your customers with a single API call. Every account carries its own account and routing numbers in your customer's name, so they can receive ACH, wire and real-time payments directly, while the funds are held at our partner bank.</p>
+      <p class="body-l">Open a named U.S. dollar account for each of your customers with a single API call. Every account carries its own account and routing numbers in your customer's name, so they can receive ACH, wire and real-time payments directly, while the funds are held at our partner bank.</p>
       <ul class="mini-grid">
         <li><h3>Issued in seconds</h3><p>Create, update and close accounts through the API or dashboard.</p></li>
         <li><h3>In your customer's name</h3><p>Payers see the right name, so payments land where they belong.</p></li>
@@ -228,26 +233,30 @@
 <section class="section alt" id="multi-currency">
   <div class="wrap split split-center">
     <div>
-      <p class="eyebrow">Multi-currency hub</p>
-      <h2>Every currency you hold and move, in one place.</h2>
-      <p class="body-l">Hold balances in multiple currencies, convert between them in a single step, and pay out or collect from one integrated hub, with one ledger behind it all.</p>
+      <p class="eyebrow">Multi-currency payment hub</p>
+      <h2>One USD account. Payouts in the world's currencies.</h2>
+      <p class="body-l">Fund payments from your U.S. dollar account and deliver them in local currency around the world, converted at booking and sent in real time, all from one integrated hub.</p>
       <ul class="points">
-        <li><h3>Hold and manage</h3><p>Keep balances in the currencies your business and your clients use most.</p></li>
-        <li><h3>Convert on your terms</h3><p>Exchange between currencies when you choose, at competitive rates, without leaving the platform.</p></li>
-        <li><h3>One ledger, one view</h3><p>Real-time balances, automatic reconciliation and reporting across every currency and account.</p></li>
+        <li><h3>Fund once, in dollars</h3><p>Keep a single USD balance. There's no need to hold and top up balances in every currency you pay out in.</p></li>
+        <li><h3>Deliver in local currency</h3><p>Each payout is converted at a competitive rate and arrives in the recipient's own currency, by push to account or push to card.</p></li>
+        <li><h3>One ledger, one view</h3><p>Every payout, conversion and status in one real-time ledger, with automatic reconciliation and reporting.</p></li>
       </ul>
     </div>
-    <div class="demo-card" aria-label="Example multi-currency balances">
+    <div class="demo-card" aria-label="Example payouts from one USD account">
       <div class="card-top">
-        <span class="label">Balances</span>
+        <span class="label">Payouts</span>
         <span class="pill pill-live"><span class="dot"></span>Live</span>
       </div>
-      <ul class="balances">
-        <li><span class="ccy-tag">USD</span><span>US dollar</span><span class="mono">1,240,500.00</span></li>
-        <li><span class="ccy-tag">EUR</span><span>Euro</span><span class="mono">318,220.40</span></li>
-        <li><span class="ccy-tag">GBP</span><span>British pound</span><span class="mono">96,010.15</span></li>
-        <li><span class="ccy-tag">MXN</span><span>Mexican peso</span><span class="mono">2,450,000.00</span></li>
-        <li><span class="ccy-tag">CAD</span><span>Canadian dollar</span><span class="mono">184,775.60</span></li>
+      <div class="amount-block">
+        <span class="ccy">Funding account · USD</span>
+        <span class="amount amount-big">$1,240,500.00</span>
+      </div>
+      <ul class="payouts">
+        <li><span class="ccy-tag">EUR</span><span>Germany</span><span class="mono">€18,370.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">GBP</span><span>United Kingdom</span><span class="mono">£7,940.50</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">MXN</span><span>Mexico</span><span class="mono">MX$86,205.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">INR</span><span>India</span><span class="mono">₹415,600.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">CAD</span><span>Canada</span><span class="mono">C$12,055.25</span><span class="sent" aria-label="Delivered"></span></li>
       </ul>
       <p class="card-note">Illustrative example.</p>
     </div>
@@ -385,7 +394,7 @@
           <option>MSB and fintech solutions</option>
           <option>Named virtual accounts (BaaS)</option>
           <option>Cross-border payments and FX</option>
-          <option>Multi-currency accounts</option>
+          <option>Multi-currency payouts</option>
           <option>Corporate treasury and cash management</option>
           <option>E-commerce</option>
           <option>Partnering as a financial institution</option>

@@ -274,3 +274,38 @@ p { margin: 0; }
 @media (min-width: 961px) { .split-reverse > :first-child { order: 0; } }
 @media (max-width: 960px) { .split-reverse > .demo-card { order: 2; } }
 @media (max-width: 600px) { .mini-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Hero route animation */
+.route { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-6); }
+.node { font: 600 12px/16px var(--font-sans); letter-spacing: .06em; padding: 5px 10px; border-radius: var(--radius-pill); border: 1px solid var(--line); color: var(--ink); background: var(--surface-subtle); }
+.node-to { background: var(--indigo); color: var(--on-indigo); border-color: var(--indigo); }
+.track { position: relative; flex: 1; height: 2px; background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px); }
+.pulse { position: absolute; top: 50%; left: 0; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--velocity); animation: travel 2.8s cubic-bezier(.6, 0, .25, 1) infinite; }
+@keyframes travel {
+  0% { left: 0; opacity: 0; transform: scale(.6); }
+  12% { opacity: 1; transform: scale(1); }
+  70% { left: calc(100% - 10px); opacity: 1; transform: scale(1); }
+  85%, 100% { left: calc(100% - 10px); opacity: 0; transform: scale(1.6); }
+}
+.pair-to { text-align: right; }
+
+/* Payout fan-out animation */
+.payouts { list-style: none; margin: 0; padding: 0; }
+.payouts li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto 20px; align-items: center; gap: var(--space-3); padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.payouts li:last-child { border-bottom: 0; }
+.payouts .mono { font-size: 15px; text-align: right; }
+.sent { position: relative; width: 18px; height: 18px; border-radius: 50%; background: var(--velocity); animation: land 6s ease-in-out infinite; }
+.sent::after { content: ""; position: absolute; left: 6px; top: 3px; width: 4px; height: 8px; border: solid var(--on-velocity); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.payouts li:nth-child(2) .sent { animation-delay: .35s; }
+.payouts li:nth-child(3) .sent { animation-delay: .7s; }
+.payouts li:nth-child(4) .sent { animation-delay: 1.05s; }
+.payouts li:nth-child(5) .sent { animation-delay: 1.4s; }
+@keyframes land {
+  0%, 6% { opacity: .2; transform: scale(.6); }
+  14%, 88% { opacity: 1; transform: scale(1); }
+  100% { opacity: .2; transform: scale(.6); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse { animation: none; left: calc(100% - 10px); }
+  .sent { animation: none; }
+}
