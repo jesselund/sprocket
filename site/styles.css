@@ -319,3 +319,5 @@ p { margin: 0; }
 .ai-ways .ai-prompt + .ai-prompt { margin-top: var(--space-2); }
 .ai-note { margin-top: var(--space-12); font-size: 14px; line-height: 22px; color: var(--ink-muted); }
 @media (max-width: 960px) { .ai-ways { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); } }
+
+sup { font-size: .6em; line-height: 0; vertical-align: super; }
