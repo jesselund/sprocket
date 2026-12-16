@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sprocket | Real-time payments for banks and MSBs</title>
-<meta name="description" content="Real-time payments and settlement for licensed money service businesses and regulated financial institutions.">
+<title>Sprocket | BaaS, real-time payments and FX for banks and MSBs</title>
+<meta name="description" content="Banking-as-a-Service, FX and real-time global payments and settlement for banks, money service businesses and regulated financial institutions.">
 <link rel="canonical" href="https://sprocket.financial/">
 <meta name="robots" content="index, follow">
 <meta property="og:site_name" content="Sprocket">
 <meta property="og:title" content="Sprocket — Move Money Fast.">
-<meta property="og:description" content="Real-time payments and settlement for licensed money service businesses and regulated financial institutions.">
+<meta property="og:description" content="Banking-as-a-Service, FX and real-time global payments and settlement for banks, money service businesses and regulated financial institutions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sprocket.financial/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://sprocket.financial/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sprocket: Move Money Fast. Real-time payments and settlement.">
+<meta property="og:image:alt" content="Sprocket: Move Money Fast. Banking-as-a-Service, FX and real-time global payments.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sprocket — Move Money Fast.">
-<meta name="twitter:description" content="Real-time payments and settlement for licensed money service businesses and regulated financial institutions.">
+<meta name="twitter:description" content="Banking-as-a-Service, FX and real-time global payments and settlement for banks, money service businesses and regulated financial institutions.">
 <meta name="twitter:image" content="https://sprocket.financial/assets/og-image.jpg">
 <meta name="theme-color" content="#0B1B2B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +29,7 @@
 <link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sprocket.financial/#organization","name":"Sprocket","legalName":"Sprocket Financial Services, Inc.","url":"https://sprocket.financial/","logo":{"@type":"ImageObject","url":"https://sprocket.financial/assets/icon-192.png","width":192,"height":192},"email":"hello@sprocket.financial","slogan":"Move Money Fast.","description":"Sprocket is a payment services integrator and operator serving banks and licensed financial institutions with real-time payments and settlement."},{"@type":"WebSite","@id":"https://sprocket.financial/#website","url":"https://sprocket.financial/","name":"Sprocket","publisher":{"@id":"https://sprocket.financial/#organization"},"inLanguage":"en-US"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sprocket.financial/#organization","name":"Sprocket","legalName":"Sprocket Financial Services, Inc.","url":"https://sprocket.financial/","logo":{"@type":"ImageObject","url":"https://sprocket.financial/assets/icon-192.png","width":192,"height":192},"email":"hello@sprocket.financial","slogan":"Move Money Fast.","description":"Sprocket is a payment services integrator and operator giving banks, money service businesses and licensed financial institutions an AI-driven Banking-as-a-Service platform: named virtual accounts, FedNow and real-time domestic payments, cross-border payments and FX.","knowsAbout":["Banking-as-a-Service","Virtual accounts","Real-time payments","FedNow","Cross-border payments","Foreign exchange","Push to card","Payment compliance"]},{"@type":"WebSite","@id":"https://sprocket.financial/#website","url":"https://sprocket.financial/","name":"Sprocket","publisher":{"@id":"https://sprocket.financial/#organization"},"inLanguage":"en-US"}]}</script>
 <meta name="color-scheme" content="dark light">
 <script>(function(){var s=null;try{s=localStorage.getItem("sprocket-theme")}catch(e){}if(s!=="light"&&s!=="dark"){var m=window.matchMedia;var told=m&&(m("(prefers-color-scheme: light)").matches||m("(prefers-color-scheme: dark)").matches);s=told?null:"dark"}if(s)document.documentElement.setAttribute("data-theme",s)})();</script>
 <link rel="stylesheet" href="style-guide/tokens.css">
@@ -39,6 +39,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
+  <div class="disclosure-bar" role="note"><div class="wrap"><p>Sprocket is not a bank. Sprocket is a payment services integrator and operator serving banks and licensed financial institutions.</p></div></div>
   <div class="wrap header-row">
     <a class="brand" href="#top" aria-label="Sprocket home">
       <img class="logo-light" src="assets/sprocket-logo-color.svg" alt="Sprocket" width="148" height="30"><img class="logo-dark" src="assets/sprocket-logo-reversed.svg" alt="Sprocket" width="148" height="30">
@@ -68,7 +69,7 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1>Move Money Fast.</h1>
-      <p class="lede">Real-time payment and settlement services for licensed money service businesses and regulated financial institutions.</p>
+      <p class="lede">Banking-as-a-Service, FX and real-time global payments and settlement for banks, money service businesses and regulated financial institutions.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#contact">Talk to our team</a>
         <a class="btn btn-ghost-inverse" href="#platform">See how it works</a>
@@ -79,15 +80,20 @@
         <span class="label">Payment</span>
         <span class="pill pill-live"><span class="dot"></span>Settled in 0.39 seconds</span>
       </div>
-      <div class="amount-block">
-        <span class="ccy">Amount</span>
-        <span class="amount amount-big">$250,000.00</span>
+      <div class="route" aria-hidden="true">
+        <span class="node">USD</span>
+        <span class="track"><span class="pulse"></span></span>
+        <span class="node node-to">EUR</span>
       </div>
-      <div class="card-row"><span>Type</span><span>Push to account</span></div>
-      <div class="card-row"><span>From</span><span>Operating account <span class="mono">••4821</span></span></div>
-      <div class="card-row"><span>To</span><span>Northwind Supply Co. <span class="mono">••0937</span></span></div>
-      <div class="card-row"><span>Reference</span><span>Invoice 4471</span></div>
-      <p class="card-note">Illustrative example.</p>
+      <div class="pair">
+        <div><span class="ccy">You send</span><span class="amount">$250,000.00</span></div>
+        <div class="pair-to"><span class="ccy">They receive</span><span class="amount">€229,600.00</span></div>
+      </div>
+      <div class="card-row"><span>Rate</span><span class="mono">0.9184</span></div>
+      <div class="card-row"><span>Foreign transaction fee</span><span class="mono">$0.00</span></div>
+      <div class="card-row"><span>Delivery</span><span>Push to account</span></div>
+      <div class="card-row"><span>To</span><span>Halden Maschinenbau GmbH <span class="mono">••4471</span></span></div>
+      <p class="card-note">Illustrative example. Not a live rate.</p>
     </div>
   </div>
 </section>
@@ -96,7 +102,7 @@
   <div class="wrap narrow center">
     <p class="eyebrow">Why Sprocket</p>
     <h2>Money should move like information.</h2>
-    <p class="body-l">Payments still pass through chains of intermediaries, batch windows and manual checks. Each one adds cost, delay and uncertainty for you and your clients. Sprocket removes that friction, so payments settle in real time while everyone moves on.</p>
+    <p class="body-l">Payments, especially across borders, still pass through chains of intermediaries, batch windows and manual checks. Each one adds cost, delay and uncertainty for you and your clients. Sprocket removes that friction, so payments settle in real time while everyone moves on.</p>
   </div>
 </section>
 
@@ -110,23 +116,57 @@
       <article class="card">
         <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/><path d="M8 6V4h8v2"/></svg></div>
         <h3>MSB and fintech solutions</h3>
-        <p>Offer your clients real-time payments and managed bank account services under your own brand, with Sprocket running the payment operations behind the scenes.</p>
+        <p>Give your clients named U.S. bank accounts, real-time payments and FX under your own brand, with Sprocket running the operations behind the scenes.</p>
       </article>
       <article class="card">
         <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
         <h3>Corporate treasury and cash management</h3>
-        <p>Move funds between accounts and entities in real time, pay vendors the moment invoices are approved, and see every position as it changes.</p>
+        <p>Move funds between accounts, entities and currencies in real time, pay vendors the moment invoices are approved, and see every position as it changes.</p>
       </article>
       <article class="card">
         <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 11.4a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.5L21 7H6"/></svg></div>
         <h3>E-commerce</h3>
-        <p>Collect from customers and pay out to sellers, merchants and partners in real time, for business-to-business and business-to-consumer payments alike.</p>
+        <p>Collect from customers and pay out to sellers, merchants and partners at home and abroad, in real time, for business-to-business and business-to-consumer payments alike.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section" id="money-movement">
+<section class="section" id="virtual-accounts">
+  <div class="wrap split split-center">
+    <div>
+      <p class="eyebrow">Named virtual accounts</p>
+      <h2>U.S. bank accounts for your customers, on demand.</h2>
+      <p class="body-l">Open a named U.S. dollar account for each of your customers with a single API call. Every account carries its own account and routing numbers in your customer's name, so they can receive ACH, wire and real-time payments directly, while the funds are held at our partner bank. With direct integration to the FedNow<sup>®</sup> Service, domestic payments arrive and settle in real time, 24 hours a day, 7 days a week.</p>
+      <ul class="mini-grid">
+        <li><h3>Issued in seconds</h3><p>Create, update and close accounts through the API or dashboard.</p></li>
+        <li><h3>In your customer's name</h3><p>Payers see the right name, so payments land where they belong.</p></li>
+        <li><h3>Automatic reconciliation</h3><p>Every incoming payment is matched to the right customer and account.</p></li>
+        <li><h3>Real-time balances</h3><p>A sub-ledger for each account, with statements and exports.</p></li>
+        <li><h3>Controls built in</h3><p>Limits, freezes and closures, with KYC and KYB at account opening.</p></li>
+        <li><h3>FedNow, 24x7</h3><p>Real-time domestic payments in and out, nights, weekends and holidays included.</p></li>
+      </ul>
+    </div>
+    <div class="demo-card" aria-label="Example named virtual account">
+      <div class="card-top">
+        <span class="label">Virtual account</span>
+        <span class="pill pill-live"><span class="dot"></span>Active</span>
+      </div>
+      <div class="amount-block">
+        <span class="ccy">Account holder</span>
+        <span class="holder">Brightline Logistics LLC</span>
+      </div>
+      <div class="card-row"><span>Account number</span><span class="mono">•••• 7215</span></div>
+      <div class="card-row"><span>Routing number</span><span class="mono">•••• 0271</span></div>
+      <div class="card-row"><span>Receives</span><span>ACH, wire, FedNow</span></div>
+      <div class="card-row"><span>Balance</span><span class="mono">$84,310.00</span></div>
+      <div class="card-row"><span>Opened</span><span>Via API</span></div>
+      <p class="card-note">Illustrative example.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="money-movement">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Push and pull</p>
@@ -160,7 +200,71 @@
   </div>
 </section>
 
-<section class="section alt" id="fund-on-demand">
+<section class="section" id="cross-border">
+  <div class="wrap split split-center split-reverse">
+    <div class="demo-card" aria-label="Example cross-border payment">
+      <div class="card-top">
+        <span class="label">Cross-border payment</span>
+        <span class="pill pill-live"><span class="dot"></span>Delivered</span>
+      </div>
+      <div class="pair">
+        <div><span class="ccy">USD</span><span class="amount">5,000.00</span></div>
+        <span class="arrow" aria-hidden="true">→</span>
+        <div><span class="ccy">MXN</span><span class="amount">86,205.00</span></div>
+      </div>
+      <div class="card-row"><span>Rate</span><span class="mono">17.2410</span></div>
+      <div class="card-row"><span>Foreign transaction fee</span><span class="mono">$0.00</span></div>
+      <div class="card-row"><span>Delivery</span><span>Push to card <span class="mono">••4418</span></span></div>
+      <div class="card-row"><span>Recipient</span><span>Ana Torres, Monterrey</span></div>
+      <p class="card-note">Illustrative example. Not a live rate.</p>
+    </div>
+    <div>
+      <p class="eyebrow">Cross-border payments and FX</p>
+      <h2>Send money abroad as fast as you send it at home.</h2>
+      <p class="body-l">Pay suppliers, partners and people in other countries in real time, converted at competitive rates and delivered straight to their bank account or debit card.</p>
+      <ul class="points">
+        <li><h3>Competitive spot rates</h3><p>Rates based on the live market, shown up front and locked when the payment is booked.</p></li>
+        <li><h3>No foreign transaction fees</h3><p>What you see in the quote is what you pay, with no hidden fees on the conversion.</p></li>
+        <li><h3>Real-time delivery</h3><p>Funds arrive by push to account or push to card, in more than 100 countries.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="multi-currency">
+  <div class="wrap split split-center">
+    <div>
+      <p class="eyebrow">Multi-currency payment hub</p>
+      <h2>One USD account. Payouts in the world's currencies.</h2>
+      <p class="body-l">Fund payments from your U.S. dollar account and deliver them in local currency around the world, converted at booking and sent in real time, all from one integrated hub.</p>
+      <ul class="points">
+        <li><h3>Fund once, in dollars</h3><p>Keep a single USD balance. There's no need to hold and top up balances in every currency you pay out in.</p></li>
+        <li><h3>Deliver in local currency</h3><p>Each payout is converted at a competitive rate and arrives in the recipient's own currency, by push to account or push to card.</p></li>
+        <li><h3>One ledger, one view</h3><p>Every payout, conversion and status in one real-time ledger, with automatic reconciliation and reporting.</p></li>
+      </ul>
+    </div>
+    <div class="demo-card" aria-label="Example payouts from one USD account">
+      <div class="card-top">
+        <span class="label">Payouts</span>
+        <span class="pill pill-live"><span class="dot"></span>Live</span>
+      </div>
+      <div class="amount-block">
+        <span class="ccy">Funding account · USD</span>
+        <span class="amount amount-big">$1,240,500.00</span>
+      </div>
+      <ul class="payouts">
+        <li><span class="ccy-tag">EUR</span><span>Germany</span><span class="mono">€18,370.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">GBP</span><span>United Kingdom</span><span class="mono">£7,940.50</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">MXN</span><span>Mexico</span><span class="mono">MX$86,205.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">INR</span><span>India</span><span class="mono">₹415,600.00</span><span class="sent" aria-label="Delivered"></span></li>
+        <li><span class="ccy-tag">CAD</span><span>Canada</span><span class="mono">C$12,055.25</span><span class="sent" aria-label="Delivered"></span></li>
+      </ul>
+      <p class="card-note">Illustrative example.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="fund-on-demand">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">For money service businesses</p>
@@ -190,11 +294,11 @@
   </div>
 </section>
 
-<section class="section" id="platform">
+<section class="section alt" id="platform">
   <div class="wrap split">
     <div>
       <p class="eyebrow">Platform</p>
-      <h2>Payments, settlement and compliance in one place.</h2>
+      <h2>Accounts, payments, FX and compliance in one place.</h2>
       <p class="body-l">Sprocket brings together the pieces that usually live in separate systems, so payments don't stall waiting on each other.</p>
     </div>
     <ul class="features">
@@ -210,7 +314,44 @@
         <span class="num mono">03</span>
         <div><h3>Compliance built in</h3><p>Know-your-customer checks, transaction monitoring and compliance reporting run alongside every payment.</p></div>
       </li>
+      <li>
+        <span class="num mono">04</span>
+        <div><h3>Ledger and reporting</h3><p>Every account, payment and conversion is recorded in one real-time ledger, reconciled automatically, with statements, exports and webhooks for every status change.</p></div>
+      </li>
     </ul>
+  </div>
+</section>
+
+<section class="section" id="ai">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">AI at the core</p>
+      <h2>One brain behind every platform service.</h2>
+      <p class="body-l">AI powers every part of Sprocket, from monitoring and compliance to the ledger and FX quotes. It reports and alerts in real time, keeps people in the loop for the decisions that matter, and puts your accounts within reach of a simple conversation.</p>
+    </div>
+    <div class="ai-ways">
+      <div>
+        <p class="ai-who">For developers</p>
+        <h3>Build with an AI assistant</h3>
+        <p>A developer agent helps write, test and debug your integration, from generating API calls to explaining why a sandbox payment failed.</p>
+        <p class="ai-prompt">“Write a webhook handler for settled payments.”</p>
+        <p class="ai-prompt">“Why did this test payout fail?”</p>
+      </div>
+      <div>
+        <p class="ai-who">For customers</p>
+        <h3>Chat with your accounts</h3>
+        <p>Check balances, find transactions and give instructions in plain language, through a familiar chat interface.</p>
+        <p class="ai-prompt">“What settled overnight?”</p>
+        <p class="ai-prompt">“Pay this invoice in euros on Friday.”</p>
+      </div>
+      <div>
+        <p class="ai-who">For automation</p>
+        <h3>Build your own agents</h3>
+        <p>Create agents that run account activity on their own, such as sweeping balances, reconciling payouts or following up on exceptions.</p>
+        <p class="ai-prompt">“Sweep balances over $50,000 to the operating account every evening.”</p>
+      </div>
+    </div>
+    <p class="ai-note">Every request, whether from a person or an agent, follows the same permissions, limits and approval rules as the API.</p>
   </div>
 </section>
 
@@ -221,8 +362,8 @@
       <h2>Go live in days, not months.</h2>
       <p class="body-l">Sprocket is built to plug into the systems you already run, so you can start moving money in real time without a long implementation project.</p>
       <ul class="points">
-        <li><h3>API-first</h3><p>Every capability, from onboarding to payments, settlement and reporting, is available through a clean, documented API with webhooks for every status change.</p></li>
-        <li><h3>AI-enabled</h3><p>AI assists with onboarding reviews, transaction monitoring and exception handling, so fewer payments wait on manual work.</p></li>
+        <li><h3>API-first</h3><p>Every capability, from onboarding to accounts, payments, FX and reporting, is available through a clean, documented API with webhooks for every status change.</p></li>
+        <li><h3>Real-time webhooks</h3><p>Get notified the moment an account, payment or conversion changes status, so your systems are always current.</p></li>
         <li><h3>Simple to integrate</h3><p>Start in a sandbox, connect with a few API calls, and go live with support from our team.</p></li>
       </ul>
     </div>
@@ -251,11 +392,13 @@
   <div class="wrap split">
     <div>
       <p class="eyebrow eyebrow-inverse">For financial institutions</p>
-      <h2>Real-time settlement, without the middlemen.</h2>
-      <p class="body-l">Community and regional banks can send and settle payments in real time through Sprocket, directly, without routing through a correspondent bank or paying fees to larger money-center banks. Sprocket handles the operational and compliance work behind every payment.</p>
+      <h2>Launch Banking-as-a-Service, without building it.</h2>
+      <p class="body-l">Community and regional banks can offer named virtual accounts, real-time domestic and cross-border payments and FX to fintechs and money service businesses through Sprocket. Payments settle directly, without routing through a correspondent bank or paying fees to larger money-center banks, and Sprocket handles the operational and compliance work behind every program.</p>
     </div>
     <ul class="handles">
+      <li><span class="check" aria-hidden="true"></span>Named virtual accounts and sub-ledgers</li>
       <li><span class="check" aria-hidden="true"></span>Real-time payment operations and settlement</li>
+      <li><span class="check" aria-hidden="true"></span>Cross-border payments and FX</li>
       <li><span class="check" aria-hidden="true"></span>Direct access, with no correspondent bank in between</li>
       <li><span class="check" aria-hidden="true"></span>Client onboarding and KYC / KYB validation</li>
       <li><span class="check" aria-hidden="true"></span>Transaction monitoring</li>
@@ -283,6 +426,9 @@
         <label for="f-type">I'm interested in</label>
         <select id="f-type" name="interest">
           <option>MSB and fintech solutions</option>
+          <option>Named virtual accounts (BaaS)</option>
+          <option>Cross-border payments and FX</option>
+          <option>Multi-currency payouts</option>
           <option>Corporate treasury and cash management</option>
           <option>E-commerce</option>
           <option>Partnering as a financial institution</option>
@@ -322,7 +468,6 @@
   <div class="wrap legal">
     <p>© <span id="year">2026</span> Sprocket Financial Services, Inc. All rights reserved.</p>
   </div>
-<div class="disclosure-bar disclosure-bottom" role="note"><div class="wrap"><p>Sprocket is not a bank. Sprocket is a payment services integrator and operator serving banks and licensed financial institutions.</p></div></div>
 </footer>
 
 <script>
