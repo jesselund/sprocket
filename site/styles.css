@@ -315,8 +315,12 @@ p { margin: 0; }
 .ai-ways h3 { margin-bottom: var(--space-3); }
 .ai-ways .ai-who { margin-bottom: var(--space-2); font: 600 13px/18px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--indigo-text); }
 .ai-ways p { color: var(--ink-muted); }
-.ai-ways .ai-prompt { margin-top: var(--space-4); padding-left: var(--space-4); border-left: 2px solid var(--indigo); color: var(--ink); font-size: 17px; line-height: 26px; font-style: italic; }
+.ai-ways .ai-prompt { margin-top: var(--space-4); padding: 10px 14px; border-radius: var(--radius-sm); background: var(--section-inverse); color: #F5F6FA; font: 400 14px/22px var(--font-mono); }
+.ai-ps { color: #3DDBC4; margin-right: 4px; }
 .ai-ways .ai-prompt + .ai-prompt { margin-top: var(--space-2); }
+.ai-ways .ai-prompt:last-child::after { content: ""; display: inline-block; width: 8px; height: 15px; margin-left: 4px; vertical-align: -2px; background: #3DDBC4; animation: caret 1.1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ai-ways .ai-prompt:last-child::after { animation: none; } }
 .ai-note { margin-top: var(--space-12); font-size: 14px; line-height: 22px; color: var(--ink-muted); }
 @media (max-width: 960px) { .ai-ways { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); } }
 
